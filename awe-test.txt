@@ -1,0 +1,1 @@
+Trying to use commit message inside VSCode
